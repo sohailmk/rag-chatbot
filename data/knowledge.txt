@@ -1,0 +1,15 @@
+Artificial Intelligence is the simulation of human intelligence.
+
+Machine Learning is a subset of AI that learns from data.
+
+Deep Learning uses neural networks with multiple layers.
+
+Natural Language Processing helps computers understand language.
+
+Physics is the study of matter, energy, and forces.
+
+Newton's laws describe motion.
+
+RAG systems combine retrieval and generation.
+
+Vector databases store embeddings for similarity search.
